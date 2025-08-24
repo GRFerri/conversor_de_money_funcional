@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor do Sonic</title>
+    <link rel="stylesheet" href="sonic.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik+Distressed&display=swap');
+    </style>
+</head>
+
+<body>
+    <video autoplay muted loop>
+        <source src="./video/Sonic 3： O Filme - Trailer Oficial.mp4" type="video/mp4">
+        Seu navegador não suporta vídeos em HTML5.
+    </video>
+    <div>
+        <h1>Conversor de Dólar do Sonic</h1>
+        <img class="sonic" src="./sonic.jpg">
+        <input placeholder="Valor em Reais" type="number">
+        <button onclick="converter()">CONVERTER!</button>
+    </div>
+</body>
+<script>
+    document.querySelector("h1").style.color = "blue"
+    const valorReal = document.querySelector("input")
+
+        function converter() {
+            const valorConvertido = valorReal.value/5.5
+
+            alert(`O valor em dólar é ${valorConvertido.toFixed(2)}`)
+        }
+</script>
+
+</html>
